@@ -1,7 +1,7 @@
 name: My Weekly Loop Build
 on:
   schedule:
-    - cron: "33 11 * * 0" # Jeden Sonntag um 11:33 UTC (08:35 MEZ)
+    - cron: "47 10 * * 0" # Jeden Sonntag um 11:33 UTC (08:35 MEZ)
   workflow_dispatch:
 
 jobs:
