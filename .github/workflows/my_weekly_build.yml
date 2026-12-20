@@ -1,0 +1,12 @@
+name: My Weekly Loop Build
+on:
+  schedule:
+    - cron: "35 7 * * 0" # Jeden Sonntag um 07:35 UTC (08:35 MEZ / 09:35 MESZ)
+  workflow_dispatch:
+
+jobs:
+  weekly_build:
+    uses: ./.github/workflows/build_loop.yml
+    with:
+      run_type: weekly
+    secrets: inherit
